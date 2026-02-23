@@ -13,6 +13,17 @@ I built this repo to **develop better research taste** by studying what the comm
 
 Compared to similar lists, this repo focuses on the **post-2022 “post-GPT era”** and puts extra emphasis on **NLP venues**.
 
+## About research taste
+
+My current takeaways:
+
+1. Early on, it’s fine (and often useful) to start with “low-hanging fruit” to learn the basics of doing research. But once you’re past the onboarding stage, you should consciously avoid staying in that regime. Still, don’t ignore strategic “land-grab” opportunities: if a line of work is easy to execute but worth owning, you can scope it cleanly and later delegate execution (e.g., to junior students) while you focus on higher-leverage problems.
+
+2. I find two modes of research: **idea-driven** (a new idea sparked by a paper) and **question-driven** (a persistent, higher-level question you keep refining). My belief is that strong, coherent research programs are mostly **question-driven**. Idea-driven projects can be great as complementary, curiosity-driven explorations—but they shouldn’t be the core that defines your trajectory.
+
+3. Rich Sutton’s “The Bitter Lesson” keeps holding up in the LLM era: **general methods that scale with compute** (search, learning, data/feedback loops) tend to beat approaches that depend on **hand-crafted knowledge** and brittle human priors. So when choosing what to study and build, I prioritize methods that keep improving as you scale—rather than techniques that look clever but don’t compound with more data/compute.
+
+
 ## How to use this list
 
 I’ve found a two-pass approach works best:
@@ -24,6 +35,8 @@ Skim broadly across years and venues. Use AI to summarize each paper: the area, 
 Deep-read papers closest to your interests. Ask: “In the same problem space, why didn’t I think of this?” Use an LLM to reconstruct the likely reasoning path, then study how the authors frame the contribution and design the experiments. Focus on decisions, not just details.
 
 **Note:** To keep this list concise, I omitted most **Outstanding Paper** nominations since there are far more of them than Best Paper winners.
+
+
 
 ## TODO
 

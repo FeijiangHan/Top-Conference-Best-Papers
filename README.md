@@ -17,8 +17,6 @@ This repository tracks best paper awards from the following top-tier venues:
 
 ### Machine Learning
 
-| Conference | Full Name | Focus |
-|---|---|---|
 | Conference | Full Name | Focus | Coverage |
 |---|---|---|---|
 | **ICLR** | International Conference on Learning Representations | Deep learning, representation learning | 2022–2026 |
@@ -46,8 +44,6 @@ This repository tracks best paper awards from the following top-tier venues:
 | Conference | Full Name | Focus | Coverage |
 |---|---|---|---|
 | **AAAI** | AAAI Conference on Artificial Intelligence | Broad AI research | 2022–2026 |
-
-> **Coverage:** 2022–2026 · **Total venues:** 10 · Extra emphasis on NLP conferences
 
 
 # Best Papers from Top-Conference

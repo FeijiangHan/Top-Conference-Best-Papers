@@ -1,8 +1,6 @@
 # Top-Conference-Best-Papers
 
-A curated list of **Best Paper award** winners from top ML/NLP venues (ICLR, NeurIPS, ICML, ACL, EMNLP, NAACL, AAAI, and more), covering **2022–2026**.
-
-## Why this repo
+A curated list of **Best Paper award** winners from top ML/NLP venues.
 
 I built this repo to **develop better research taste** by studying what the community consistently recognizes as high-impact work. Award papers are often great references for:
 
@@ -11,11 +9,66 @@ I built this repo to **develop better research taste** by studying what the comm
 * **Experimental rigor** (what survives reviewer pushback)
 * **Communication** (how strong ideas are presented clearly)
 
-Compared to similar lists, this repo focuses on the **post-2022 “post-GPT era”** and puts extra emphasis on **NLP venues**.
+Compared to similar repos/lists, this repo focuses on the **post-2022 “post-GPT era”** and puts extra emphasis on **NLP venues**.
+
+## Conferences Covered
+
+This repository tracks best paper awards from the following top-tier venues:
+
+### Machine Learning
+
+| Conference | Full Name | Focus |
+|---|---|---|
+| Conference | Full Name | Focus | Coverage |
+|---|---|---|---|
+| **ICLR** | International Conference on Learning Representations | Deep learning, representation learning | 2022–2026 |
+| **NeurIPS** | Conference on Neural Information Processing Systems | ML theory, algorithms, applications | 2022–2025 |
+| **ICML** | International Conference on Machine Learning | Broad ML research | 2022–2025 |
+
+### Natural Language Processing
+
+| Conference | Full Name | Focus | Coverage |
+|---|---|---|---|
+| **ACL** | Annual Meeting of the Association for Computational Linguistics | Core NLP research | 2022–2025 |
+| **EMNLP** | Conference on Empirical Methods in Natural Language Processing | Empirical NLP methods | 2023–2025 |
+| **NAACL** | Annual Conference of the North American Chapter of the ACL | NLP with North American focus | 2022–2025 |
+
+### Computer Vision
+
+| Conference | Full Name | Focus | Coverage |
+|---|---|---|---|
+| **CVPR** | Conference on Computer Vision and Pattern Recognition | Vision & pattern recognition | 2022–2026 |
+| **ICCV** | International Conference on Computer Vision | Vision research (biennial, odd years) | 2025 |
+| **ECCV** | European Conference on Computer Vision | Vision research (biennial, even years) | 2022, 2024 |
+
+### Artificial Intelligence
+
+| Conference | Full Name | Focus | Coverage |
+|---|---|---|---|
+| **AAAI** | AAAI Conference on Artificial Intelligence | Broad AI research | 2022–2026 |
+
+> **Coverage:** 2022–2026 · **Total venues:** 10 · Extra emphasis on NLP conferences
+
 
 # Best Papers from Top-Conference
 
 ## ICLR
+
+### Outstanding Papers 2026
+
+* LLMs Get Lost In Multi-Turn Conversation (ICLR 2026) 
+  [[Paper](https://openreview.net/forum?id=VKGTGGcwl6)]<br>
+  *Authors: Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville*
+
+* Transformers are Inherently Succinct (ICLR 2026) 
+  [[Paper](https://openreview.net/forum?id=Yxz92UuPLQ)]<br>
+  *Authors: Pascal Bergsträßer, Ryan Cotterell, Anthony Widjaja Lin*
+
+#### Outstanding Paper Honorable Mentions
+
+* The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm (ICLR 2026) 
+  [[Paper](https://openreview.net/forum?id=yRtgZ1K8hO)]<br>
+  *Authors: Noah Amsel, David Persson, Christopher Musco, Robert M. Gower*
 
 ### Outstanding Papers 2025
 
@@ -1063,6 +1116,20 @@ Alexander Spangher, Xiang Ren, Jonathan May, Nanyun Peng
 
 # CVPR 
 
+### Best Papers 2026
+
+#### Best Paper Award:
+
+* Efficiently Reconstructing Dynamic Scenes One D4RT at a Time (CVPR 2026) 
+  [[Paper](https://arxiv.org/abs/2512.08924)]<br>
+  *Authors: Chuhan Zhang, Guillaume Le Moing, Skanda Koppula, Ignacio Rocco, Liliane Momeni, Junyu Xie, Shuyang Sun, Rahul Sukthankar, Joëlle K. Barral, Raia Hadsell, Zoubin Ghahramani, Andrew Zisserman, Junlin Zhang, Mehdi S. M. Sajjadi*
+
+#### Best Student Paper Award:
+
+* Native and Compact Structured Latents for 3D Generation (CVPR 2026) 
+  [[Paper](https://arxiv.org/abs/2512.14692)]<br>
+  *Authors: Jianfeng Xiang, Xiaoxue Chen, Sicheng Xu, Ruicheng Wang, Zelong Lv, Yu Deng, Hongyuan Zhu, Yue Dong, Hao Zhao, Nicholas Jing Yuan, Jiaolong Yang*
+
 ### Best Papers 2025
 
 #### Best Paper Award:
@@ -1380,6 +1447,35 @@ Alexander Spangher, Xiang Ren, Jonathan May, Nanyun Peng
   [[Paper](https://link.springer.com/chapter/10.1007/978-3-642-33715-4_54)]<br>
   *Authors: N. Silberman, D. Hoiem, P. Kohli, R. Fergus*
 
+
+
+## ICCV
+
+### Best Papers 2025
+
+#### Best Paper Award (Marr Prize):
+
+* Generating Physically Stable and Buildable Brick Structures from Text (ICCV 2025) 
+  [[Paper](https://arxiv.org/abs/2505.05469)]<br>
+  *Authors: Ava Pun, Kangle Deng, Ruixuan Liu, Deva Ramanan, Changliu Liu, Jun-Yan Zhu*
+
+#### Best Paper Honorable Mention:
+
+* Spatially-Varying Autofocus (ICCV 2025) 
+  [[Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Qin_Spatially-Varying_Autofocus_ICCV_2025_paper.html)]<br>
+  *Authors: Yingsi Qin, Aswin C. Sankaranarayanan, Matthew O'Toole*
+
+#### Best Student Paper Award:
+
+* FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models (ICCV 2025) 
+  [[Paper](https://arxiv.org/abs/2412.08629)]<br>
+  *Authors: Vladimir Kulikov, Matan Kleiner, Inbar Huberman-Spiegelglas, Tomer Michaeli*
+
+#### Best Student Paper Honorable Mention:
+
+* RayZer: A Self-supervised Large View Synthesis Model (ICCV 2025) 
+  [[Paper](https://arxiv.org/abs/2505.00702)]<br>
+  *Authors: Hanwen Jiang, Hao Tan, Peng Wang, Haian Jin, Yue Zhao, Sai Bi, Kai Zhang, Fujun Luan, Kalyan Sunkavalli, Qixing Huang, Georgios Pavlakos*
 
 
 ## AAAI

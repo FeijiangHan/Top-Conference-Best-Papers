@@ -9,7 +9,7 @@ I built this repo to **develop better research taste** by studying what the comm
 * **Experimental rigor** (what survives reviewer pushback)
 * **Communication** (how strong ideas are presented clearly)
 
-Compared to similar repos/lists, this repo focuses on the **post-2022 “post-GPT era”** and puts extra emphasis on **NLP venues**.
+Compared to similar repos/lists, this repo focuses on the **2022-2026 “post-GPT era”** and puts extra emphasis on **NLP venues**.
 
 ## Conferences Covered
 

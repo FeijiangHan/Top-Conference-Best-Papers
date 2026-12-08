@@ -20,15 +20,15 @@ This repository tracks best paper awards from the following top-tier venues:
 | Conference | Full Name | Focus | Coverage |
 |---|---|---|---|
 | **ICLR** | International Conference on Learning Representations | Deep learning, representation learning | 2022–2026 |
-| **NeurIPS** | Conference on Neural Information Processing Systems | ML theory, algorithms, applications | 2022–2025 |
-| **ICML** | International Conference on Machine Learning | Broad ML research | 2022–2025 |
+| **NeurIPS** | Conference on Neural Information Processing Systems | ML theory, algorithms, applications | 2022–2026 |
+| **ICML** | International Conference on Machine Learning | Broad ML research | 2022–2026 |
 
 ### Natural Language Processing
 
 | Conference | Full Name | Focus | Coverage |
 |---|---|---|---|
-| **ACL** | Annual Meeting of the Association for Computational Linguistics | Core NLP research | 2022–2025 |
-| **EMNLP** | Conference on Empirical Methods in Natural Language Processing | Empirical NLP methods | 2023–2025 |
+| **ACL** | Annual Meeting of the Association for Computational Linguistics | Core NLP research | 2022–2026 |
+| **EMNLP** | Conference on Empirical Methods in Natural Language Processing | Empirical NLP methods | 2023–2026 |
 | **NAACL** | Annual Conference of the North American Chapter of the ACL | NLP with North American focus | 2022–2025 |
 
 ### Computer Vision
@@ -37,7 +37,7 @@ This repository tracks best paper awards from the following top-tier venues:
 |---|---|---|---|
 | **CVPR** | Conference on Computer Vision and Pattern Recognition | Vision & pattern recognition | 2022–2026 |
 | **ICCV** | International Conference on Computer Vision | Vision research (biennial, odd years) | 2025 |
-| **ECCV** | European Conference on Computer Vision | Vision research (biennial, even years) | 2022, 2024 |
+| **ECCV** | European Conference on Computer Vision | Vision research (biennial, even years) | 2022, 2024, 2026 |
 
 ### Artificial Intelligence
 
@@ -65,6 +65,16 @@ This repository tracks best paper awards from the following top-tier venues:
 * The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm (ICLR 2026) 
   [[Paper](https://openreview.net/forum?id=yRtgZ1K8hO)]<br>
   *Authors: Noah Amsel, David Persson, Christopher Musco, Robert M. Gower*
+
+#### Test of Time
+
+* Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks (ICLR 2016) 
+  [[Paper](https://arxiv.org/abs/1511.06434)]<br>
+  *Authors: Alec Radford, Luke Metz, Soumith Chintala*
+
+* Continuous control with deep reinforcement learning (ICLR 2016) 
+  [[Paper](https://arxiv.org/abs/1509.02971)]<br>
+  *Authors: Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, Daan Wierstra*
 
 ### Outstanding Papers 2025
 
@@ -278,6 +288,52 @@ This repository tracks best paper awards from the following top-tier venues:
 
 ## NeurIPS
 
+### Best Papers 2026
+
+#### Best papers (Main Track):
+
+* Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2605.13684)]<br>
+  *Authors: Shashaank Aiyer, Yishay Mansour, Shay Moran, Han Shao, Tom Waknine*
+
+* Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2512.13607)]<br>
+  *Authors: Boxin Wang, Chankyu Lee, Nayeon Lee, Sheng-Chieh Lin, Wenliang Dai, Yang Chen, Yangyi Chen, Zhuolin Yang, Zihan Liu, Mohammad Shoeybi, Bryan Catanzaro, Wei Ping*
+
+* Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2603.28764)]<br>
+  *Authors: N Alex Cayco Gajic, Arthur Pellegrino*
+
+* Targeted Review for AI-Assisted Biodiversity Surveys: Active Continuous-Score Occupancy Modeling (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2609.25657)]<br>
+  *Authors: Timm Haucke, Lauren Harrell, Justin Kay, Mary K. Clapp, Sara Beery*
+
+#### Runners ups (Main Track):
+
+* Prediction Under Imperfect Compression: A Theory of Approximate MDL (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2606.04834)]<br>
+  *Authors: Qian Li, Xinyu Mao, Shang-Hua Teng, Guangxu Yang*
+
+* Uniform-in-Time Weak Propagation of Chaos in Shallow Neural Networks (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2605.22010)]<br>
+  *Authors: Margalit Glasgow, Joan Bruna*
+
+#### Best paper (Evaluations & Datasets Track):
+
+* MoveBench: A Benchmark for Global-Scale Wildlife Movement Forecasting (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2609.15780)]<br>
+  *Authors: Justin Kay, …, Sara Beery (see arXiv for the full author list)*
+
+#### Runners ups (Evaluations & Datasets Track):
+
+* HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation (NeurIPS 2026) 
+  [[Paper](https://arxiv.org/abs/2606.31682)]<br>
+  *Authors: Jaehwi Song, Suchae Jeong, Byeongguk Jeon, Sungdong Kim, Minjoon Seo, Hyungmok Son, Kimin Lee*
+
+* Are Evaluation Outcomes Artifacts of Design Choices? Evidence from 1,134 Counterfactual Resume Screening Studies (NeurIPS 2026) 
+  [[Paper](https://neurips.cc/virtual/2026/loc/sydney/poster/138976)]<br>
+  *Authors: Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, Alex Dow, Hanna Wallach, Jennifer Wortman Vaughan, Carlos Guestrin, Tatsunori Hashimoto, Solon Barocas*
+
 
 
 ### Best Papers 2025
@@ -479,6 +535,56 @@ This repository tracks best paper awards from the following top-tier venues:
 
 
 ## ICML
+
+### Outstanding Papers 2026
+
+* High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions (ICML 2026) 
+  [[Paper](https://arxiv.org/abs/2602.01338)]<br>
+  *Authors: Fan Chen, Sinho Chewi, Constantinos Daskalakis, Alexander Rakhlin*
+
+* The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models (ICML 2026) 
+  [[Paper](https://arxiv.org/abs/2601.15165)]<br>
+  *Authors: Zanlin Ni, Shenzhi Wang, Yang Yue, Tianyu Yu, Weilin Zhao, Yeguo Hua, Tianyi Chen, Jun Song, Cheng Yu, Bo Zheng, Gao Huang*
+
+#### Outstanding Paper Honorable Mentions:
+
+* The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes (ICML 2026) 
+  [[Paper](https://arxiv.org/abs/2602.15515)]<br>
+  *Authors: Mohammad Taufeeque, Stefan Heimersheim, Adam Gleave, Chris Cundy*
+
+* Motion Attribution for Video Generation (ICML 2026) 
+  [[Paper](https://arxiv.org/abs/2601.08828)]<br>
+  *Authors: Xindi Wu, Despoina Paschalidou, Jun Gao, Antonio Torralba, Laura Leal-Taixé, Olga Russakovsky, Sanja Fidler, Jonathan Lorraine*
+
+* How much can language models memorize? (ICML 2026) 
+  [[Paper](https://arxiv.org/abs/2505.24832)]<br>
+  *Authors: John X. Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar*
+
+* A Random Matrix Perspective on the Consistency of Diffusion Models (ICML 2026) 
+  [[Paper](https://arxiv.org/abs/2602.02908)]<br>
+  *Authors: Binxu Wang, Jacob Zavatone-Veth, Cengiz Pehlevan*
+
+* To Grok Grokking: Provable Grokking in Ridge Regression (ICML 2026) 
+  [[Paper](https://arxiv.org/abs/2601.19791)]<br>
+  *Authors: Mingyue Xu, Gal Vardi, Itay Safran*
+
+#### Outstanding Position Paper:
+
+* Position: The Alignment Community is Unintentionally Building a Censor's Toolkit (ICML 2026) 
+  [[Paper](https://proceedings.mlr.press/v306/ball26c.html)]<br>
+  *Authors: Sarah Ball, Phil Hackemann*
+
+#### Outstanding Position Paper Honorable Mention:
+
+* Position: AI/ML Deepfake Research is Misaligned with AI Generated Non-Consensual Intimate Imagery (AIG-NCII) (ICML 2026) 
+  [[Paper](https://proceedings.mlr.press/v306/qiwei26a.html)]<br>
+  *Authors: Li Qiwei, Wells Lucas Santo, Sarita Schoenebeck, Eric Gilbert*
+
+#### Test of Time Award:
+
+* Asynchronous Methods for Deep Reinforcement Learning (ICML 2016) 
+  [[Paper](https://arxiv.org/abs/1602.01783)]<br>
+  *Authors: Volodymyr Mnih, Adrià Puigdomènech Badia, Mehdi Mirza, Alex Graves, Timothy P. Lillicrap, Tim Harley, David Silver, Koray Kavukcuoglu*
 
 ### Outstanding Papers 2025
 
@@ -700,6 +806,88 @@ This repository tracks best paper awards from the following top-tier venues:
 
 # ACL
 
+## Best Papers 2026
+
+- **Characterizing the Expressivity of Local Attention in Transformers** [[Paper](https://aclanthology.org/2026.acl-long.1739/)]
+  *Jiaoda Li, Ryan Cotterell*
+- **Memory Efficiency and Resource-Rational Encoding in Sentence Processing** [[Paper](https://aclanthology.org/2026.acl-long.1550/)]
+  *Weijie Xu, Brian Dillon, Richard Futrell*
+- **The Imperfective Paradox in Large Language Models** [[Paper](https://aclanthology.org/2026.acl-long.689/)]
+  *Bolei Ma, Yusuke Miyao*
+
+### Outstanding Papers
+
+- **Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection** [[Paper](https://aclanthology.org/2026.acl-long.235/)]
+  *Yang Li, Qiang Sheng, Zhengjia Wang, Yehan Yang, Danding Wang, Juan Cao*
+- **CAR-bench: Evaluating the Consistency and Limit-Awareness of LLM Agents under Real-World Uncertainty** [[Paper](https://aclanthology.org/2026.acl-long.1886/)]
+  *Johannes Kirmayr, Lukas Stappen, Elisabeth Andre*
+- **CIG: Measuring Conversational Information Gain in Deliberative Dialogues with Semantic Memory Dynamics** [[Paper](https://aclanthology.org/2026.acl-long.2203/)]
+  *Ming-Bin Chen, Jey Han Lau, Lea Frermann*
+- **CURE: Critique-Driven Unified Reinforcement Learning for Test-Time Self-Improvement** [[Paper](https://aclanthology.org/2026.acl-long.1321/)]
+  *Guirong Chen, Shuqi Ye, Wenkai Yang, Shiqi Shen, Guangyao Shen, Yankai Lin*
+- **CxMP: A Linguistic Minimal-Pair Benchmark for Evaluating Constructional Understanding in Language Models** [[Paper](https://aclanthology.org/2026.acl-long.2132/)]
+  *Miyu Oba, Saku Sugawara*
+- **Evolutionary Guided Decoding: Iterative Value Refinement for LLMs** [[Paper](https://aclanthology.org/2026.acl-long.148/)]
+  *Zhenhua Liu, Lijun Li, Ruizhe Chen, Yuxian Jiang, Tong Zhu, Zhaochen Su, Wenliang Chen, Jing Shao*
+- **From Local to Global: Revisiting Structured Pruning Paradigms for Large Language Models** [[Paper](https://aclanthology.org/2026.acl-long.1653/)]
+  *Ziyan Wang, Enmao Diao, Qi Le, Pu Wang, Minwoo Lee, Shu-ping Yeh, Evgeny Stupachenko, Hao Feng, Li Yang*
+- **GeoRA: Geometry-Aware Low-Rank Adaptation for RLVR** [[Paper](https://aclanthology.org/2026.acl-long.1110/)]
+  *Jiaying Zhang, Lei Shi, Jiguo Li, Jun Xu, Jiuchong Gao, Jinghua Hao, Renqing He*
+- **Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs** [[Paper](https://aclanthology.org/2026.acl-long.419/)]
+  *Zhenyu Liu, Xuanyu Zhang, Yunxin Li, Qixun Teng, Shenyuan Jiang, Haolan Chen, Mingjun Zhao, Fanbo Meng, Yu Xu, Yancheng He, Baotian Hu, Haizhou Li, Min Zhang*
+- **Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage** [[Paper](https://aclanthology.org/2026.acl-long.270/)]
+  *Jinwei Hu, Xinmiao Huang, Youcheng Sun, Yi Dong, Xiaowei Huang*
+- **Massively Multilingual Joint Segmentation and Glossing** [[Paper](https://aclanthology.org/2026.acl-long.1657/)]
+  *Michael Ginn, Lindia Tjuatja, Enora Rice, Ali Marashian, Maria Valentini, Jasmine Xu, Graham Neubig, Alexis Palmer*
+- **MauBERT: Universal Phonetic Inductive Biases for Few-Shot Acoustic Units Discovery** [[Paper](https://aclanthology.org/2026.acl-long.24/)]
+  *Angelo Ortiz Tandazo, Manel Khentout, Youssef Benchekroun, Thomas Hueber, Emmanuel Dupoux*
+- **Maximizing Local Entropy Where It Matters: Prefix-Aware Localized LLM Unlearning** [[Paper](https://aclanthology.org/2026.acl-long.893/)]
+  *Naixin Zhai, Pengyang Shao, Binbin Zheng, Yonghui Yang, Fei Shen, Long Bai, Xun Yang*
+- **MediEval: A Unified Medical Benchmark for Patient-Contextual and Knowledge-Grounded Reasoning in LLMs** [[Paper](https://aclanthology.org/2026.acl-long.734/)]
+  *Zhan Qu, Michael Färber*
+- **Mind the (DH) Gap! A Contrast in Risky Choices Between Reasoning and Conversational LLMs** [[Paper](https://aclanthology.org/2026.acl-long.479/)]
+  *Luise Ge, Yongyan Zhang, Yevgeniy Vorobeychik*
+- **Rethinking Entropy Interventions in RLVR: An Entropy Change Perspective** [[Paper](https://aclanthology.org/2026.acl-long.1436/)]
+  *Zhezheng Hao, Hong Wang, Haoyang Liu, Jian Luo, Jiarui Yu, Hande Dong, Qiang Lin, Can Wang, Jiawei Chen*
+- **Systematicity between Forms and Meanings across Languages Supports Efficient Communication** [[Paper](https://aclanthology.org/2026.acl-long.1340/)]
+  *Doreen Osmelak, Yang Xu, Michael Hahn, Kate McCurdy*
+- **ViLL-E: Video LLM Embeddings for Retrieval** [[Paper](https://aclanthology.org/2026.acl-long.2003/)]
+  *Rohit Gupta, Jayakrishnan Unnikrishnan, Fan Fei, Sheng Liu, Son Tran, Mubarak Shah*
+
+### Best Social Impact Paper
+
+- **Afri-MCQA: Multimodal Cultural Question Answering for African Languages** [[Paper](https://aclanthology.org/2026.acl-long.1869/)]
+  *Atnafu Lambebo Tonja, Srija Anand, Emilio Villa-Cueva, Israel Abebe Azime, Jesujoba Oluwadara Alabi, Muhidin A. Mohamed, Debela Desalegn Yadeta, Negasi Haile Abadi, Abigail Oppong, Nnaemeka Casmir Obiefuna, Idris Abdulmumin, Naome A Etori, Eric Peter Wairagala, Kanda Patrick Tshinu, Imanigirimbabazi Emmanuel, Gabofetswe Malema, Alham Fikri Aji, David Ifeoluwa Adelani, Thamar Solorio*
+- **DIA-HARM: Dialectal Disparities in Harmful Content Detection Across 50 English Dialects** [[Paper](https://aclanthology.org/2026.acl-long.144/)]
+  *Jason S Lucas, Matt Murtagh White, Ali Al-Lawati, Uchendu Uchendu, Adaku Uchendu, Dongwon Lee*
+- **Your Students Don’t Use LLMs Like You Wish They Did** [[Paper](https://aclanthology.org/2026.acl-long.875/)]
+  *Sebastian Kobler, Matthew Clemson, Angela Sun, Jonathan K. Kummerfeld*
+
+### Best Resource Paper
+
+- **Audio MultiChallenge: A Multi-Turn Evaluation of Spoken Dialogue Systems on Natural Human Interaction** [[Paper](https://aclanthology.org/2026.acl-long.1654/)]
+  *Advait Gosai, Tyler Vuong, Utkarsh Tyagi, Steven Li, Wenjia You, Miheer Bavare, Arda Uçar, Zhongwang Fang, Brian Jang, Bing Liu, Yunzhong He*
+- **HSCodeComp: A Realistic and Expert-level Agent Benchmark for Hierarchical Rule Application** [[Paper](https://aclanthology.org/2026.acl-long.937/)]
+  *Tian Lan, Yiqian Yang, Qianghuai Jia, Li Zhu, Hui Jiang, Hang Zhu, Weihua Luo, Longyue Wang*
+- **ImplicitMemBench: Measuring Unconscious Behavioral Adaptation in Large Language Models** [[Paper](https://aclanthology.org/2026.acl-long.1301/)]
+  *Chonghan Qin, Xiachong Feng, Weitao Ma, Xiaocheng Feng, Lingpeng Kong*
+- **VeriTaS: The First Dynamic Benchmark for Multimodal Automated Fact-Checking** [[Paper](https://aclanthology.org/2026.acl-long.1948/)]
+  *Mark Rothermel, Marcus Kornmann, Marcus Rohrbach, Anna Rohrbach*
+
+### Best Theme Paper
+
+- **CoSToM: Causal-oriented Steering for Intrinsic Theory-of-Mind Alignment in Large Language Models** [[Paper](https://aclanthology.org/2026.acl-long.421/)]
+  *Mengfan Li, Xuanhua Shi, Yang Deng*
+- **Mapping the Circumplex of Affect: Geometric Analysis of Emotion Representations via Hyperspherical Contrastive Learning** [[Paper](https://aclanthology.org/2026.acl-long.772/)]
+  *Yusuke Yamauchi, Akiko Aizawa*
+
+### Best Demonstration Paper
+
+- **The olmOCR Project: Building Fully Open OCR using VLMs** [[Paper](https://aclanthology.org/2026.acl-demo.62/)]
+  *Jake Poznanski, Kyle Lo, Luca Soldaini*
+
+
+
 ## Best Papers 2025
 
 - **A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive**
@@ -842,6 +1030,87 @@ Weaker Than You Think: A Critical Look at Weakly Supervised Learning
 
 
 # EMNLP
+
+### Best Paper 2026
+
+- **DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering** [[Paper](https://aclanthology.org/2026.emnlp-main.140/)]
+  *Neha Srikanth, Jordan Boyd-Graber, Rachel Rudinger*
+- **Don’t Read Everything: A Curvature-Conditioned Query for Linear Attention** [[Paper](https://aclanthology.org/2026.emnlp-main.1153/)]
+  *Dong Le, Thong Thanh Nguyen, Cong-Duy T Nguyen, Anh Tuan Luu*
+
+#### Outstanding Papers
+
+1. **Accelerating Constrained Decoding with Token Space Compression** [[Paper](https://aclanthology.org/2026.emnlp-main.749/)]
+   *Michael Sullivan, Alexander Koller*
+2. **Accountable AI with Grounded, Faithful, Consistent, Actionable Rationales: A Case Study in Clinical Trial Matching with VERDICT** [[Paper](https://aclanthology.org/2026.emnlp-main.2598/)]
+   *Zikai Zhou, Yufei Jin, Yilin Xu, Yu-Chiang Wang, Chieh-Ju Chao, Monica Lam*
+3. **Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed in Reference Games Without Forming Conceptual Pacts** [[Paper](https://aclanthology.org/2026.emnlp-main.1978/)]
+   *Po-Ya Angela Wang, Chinmaya Mishra, Asli Ozyurek, Paula Rubio-Fernandez, Esam Ghaleb*
+4. **Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?** [[Paper](https://aclanthology.org/2026.emnlp-main.1129/)]
+   *Jiyao Liu, Jinjie Wei, Wanying Qu, Chenglong Ma, Junzhi Ning, Yunheng Li, Ying Chen, Jiafan Zhang, Pengcheng Chen, Xin Gao, Ming Hu, Xin Wang, Shujian Gao, Dingkang Yang, Zhongying Deng, Jin Ye, Lihao Liu, Junjun He, Ningsheng Xu*
+5. **Conformal Certification of Reasoning Trace Prefixes** [[Paper](https://aclanthology.org/2026.emnlp-main.1776/)]
+   *Matt Y. Cheung, Ashok Veeraraghavan, Hanjie Chen, Guha Balakrishnan*
+6. **Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following** [[Paper](https://aclanthology.org/2026.emnlp-main.1037/)]
+   *Yanzhao Zheng, Yuanqiang Yu, Tianze Xu, Chao Ma, Zhentao Zhang, Jihuai Zhu, Baohua Dong, Hangcheng Zhu, Ruohui Huang*
+7. **D3-Gym: Constructing Real-World Verifiable Environments for Data-Driven Discovery** [[Paper](https://aclanthology.org/2026.emnlp-main.1501/)]
+   *Hanane Nour Moussa, Yifei Li, Zhuoyang Li, Yankai Yang, Cheng Tang, Tianshu Zhang, Nesreen K. Ahmed, Ali Payani, Ziru Chen, Huan Sun*
+8. **Diffusion Large Language Models for Visual Speech Recognition** [[Paper](https://aclanthology.org/2026.emnlp-main.1826/)]
+   *Jeong Hun Yeo, Chae Won Kim, Hyeongseop Rha, Yong Man Ro*
+9. **Do Benchmarks Measure the Same Thing? Evaluation-Free Benchmark Redundancy Analysis with SAE** [[Paper](https://aclanthology.org/2026.emnlp-main.1284/)]
+   *Yaoning Wang, Jiahao Ying, Yubo Ma, Yu Wan, Dayiheng Liu, Yixin Cao, Yu-Gang Jiang*
+10. **Double Trouble: Bilingual Pretraining Leaves Language-Conditioned Effects in Shared-Language Representations** [[Paper](https://aclanthology.org/2026.emnlp-main.2062/)]
+   *Anjishnu Mukherjee, Ziwei Zhu, Antonios Anastasopoulos*
+11. **Format as Nuisance: Intervention-Inspired Cross-Format Distillation for Knowledge Conflicts** [[Paper](https://aclanthology.org/2026.emnlp-main.2028/)]
+   *Yue Yu, Wang Luo, Shenghao Ye, Zepeng Bao, Jiacheng Liu, Yongqi Li, Wenxin Tang, Tieyun Qian*
+12. **From Token Probabilities to Semantic Constraints: Towards Declarative Probabilistic Evaluation of Language Models** [[Paper](https://aclanthology.org/2026.emnlp-main.1752/)]
+   *Kyle Richardson, Cullen Anderson, Pranav Balakrishnan, Takuto Ban, Daksha Ladia, Ankita Gupta, Marisa Hudspeth*
+13. **In-Place Feedback: Reliable Refinement for Multi-Turn Expert-LLM Collaboration** [[Paper](https://aclanthology.org/2026.emnlp-main.1338/)]
+   *Youngbin Choi, Minjong Lee, Saemi Moon, Seunghyuk Cho, Chaehyeon Chung, MoonJeong Park, Dongwoo Kim*
+14. **Language Identification for Non-Standard Varieties: Language Varieties as Geolects on a Geodesic Grid** [[Paper](https://aclanthology.org/2026.emnlp-main.2175/)]
+   *Sina Ahmadi, Rico Sennrich*
+15. **Omnilingual MT: Machine Translation for 1,600 Languages** [[Paper](https://aclanthology.org/2026.emnlp-main.1280/)]
+   *Belen Alastruey, Niyati Bafna, Andrea Caciolai, Kevin Heffernan, Artyom Kozhevnikov, Christophe Ropers, Eduardo Sánchez, Charles-Éric Saint-James, Ioannis Tsiamas, Xiang Tony Cao, Chierh Cheng, Joe Chuang, Paul-Ambroise Duquenne, Mark Duppenthaler, Cynthia Gao, Pere-Lluís Huguet Cabot, João Maria Janeiro, Jean Maillard, Gabriel Eduardo Mejia-Gonzalez, Holger Schwenk, Edan Toledo, Arina Turkatenko, Albert Ventayol-Boada, Ravi Arikapudi, Nathanial Paul Ekberg, Rashel Moritz, Alexandre Mourachko, Surya Parimi, Mary Williamson, Shireen Yates, David Dale, Marta R. Costa-jussà*
+16. **OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training** [[Paper](https://aclanthology.org/2026.emnlp-main.1090/)]
+   *Haiyue Song, Huy Hien Vu, Masao Utiyama*
+17. **Race in the Record: Measuring Racial Signal and Model Inference in Police Arrest Narratives** [[Paper](https://aclanthology.org/2026.emnlp-main.1850/)]
+   *Arka Dutta, Ted Forsyth, O. Nicholas Robertson, Ashiqur R. KhudaBukhsh*
+18. **Rethinking the Evaluation of Efficiency Methods for Multi-Agent Systems** [[Paper](https://aclanthology.org/2026.emnlp-main.798/)]
+   *Jiamu Zhang, Lingxi Zhang, Pengjun Lu, Qiyue Zhang, Yu-Neng Chuang, Zhengchen Li, Shuai Xu, Vipin Chaudhary, Hanjie Chen*
+19. **SkillHarm: Lifecycle-Aware Skill-Based Attacks via Automated Construction** [[Paper](https://aclanthology.org/2026.emnlp-main.948/)]
+   *Yuting Ning, Zhehao Zhang, Yash Kumar Lal, Boyu Gou, Junyi Li, Weitong Ruan, Chentao Ye, Rahul Gupta, Diyi Yang, Yu Su, Huan Sun*
+20. **The Cost of Sounding Different: Accent Bias in Audio Language Models** [[Paper](https://aclanthology.org/2026.emnlp-main.1612/)]
+   *Aruna Srivastava, Orevaoghene Ahia, Li Lucy, Ashley Christendat, Sameep Chattopadhyay, Farhan Samir, Tejumade Afonja, Valentin Hofmann, Sachin Kumar, Noah A. Smith, Yulia Tsvetkov*
+21. **UReason: Benchmarking Reasoning-to-Generation Alignment in Unified Multimodal Models** [[Paper](https://aclanthology.org/2026.emnlp-main.2519/)]
+   *Cheng Yang, Chufan Shi, Bo Shui, Yaokang Wu, Muzi Tao, Huijuan Wang, Ivan Yee Lee, Yong Liu, Xuezhe Ma, Taylor Berg-Kirkpatrick*
+22. **When Must Faithful Chain-of-Thought Fail? An Information-Theoretic Bound and Its Empirical Limits** [[Paper](https://aclanthology.org/2026.emnlp-main.1823/)]
+   *Jikun Wu, Dongxin Guo, SM Yiu*
+
+#### Best Theme Paper
+
+- **Beyond “To whom it may concern”: Tailoring Machine Translation to Audience and Intent** [[Paper](https://aclanthology.org/2026.emnlp-main.2523/)]
+  *Raphaël Merx, Ekaterina Vylomova, Trevor Cohn*
+
+#### Best Resource Paper
+
+- **XYBench: Can LLMs Respond Pragmatically to Queries with Misconceptions?** [[Paper](https://aclanthology.org/2026.emnlp-main.2646/)]
+  *Akhila Yerukola, Jena D. Hwang, Mingqian Zheng, Jenna Godsey, Hyunwoo Kim, Valentina Pyatkin, Jennifer Hu, Maarten Sap*
+
+#### Best Social Impact Paper
+
+- **Clinically Grounded Privacy Evaluation of Medical LMs** [[Paper](https://aclanthology.org/2026.emnlp-main.2388/)]
+  *Sasha Ronaghi, Sana Tonekaboni, Lena Stempfle, Vivian Utti, Jordan Li Cahoon, Nathaniel Hendrix, Ayin Vala, Marzyeh Ghassemi, Emily Alsentzer*
+
+#### Best Demo Paper
+
+- **WonderEcon: An Interactive LLM-Agent System for Simulating Economies** [[Paper](https://aclanthology.org/2026.emnlp-demos.77/)]
+  *Jing Qian, Boyu Liu, Wenyuan Gu, Hang Ruan, Cheng Huo, Junjie Yang, Mingyu Deng, Jiale Han, Benyou Wang*
+
+#### Best Demo Paper Runner-Up
+
+- **CoDA: A Human-LM Collaborative Codebook Development Assistant for Domain-Specific Text Annotation** [[Paper](https://aclanthology.org/2026.emnlp-demos.53/)]
+  *Jaspreet Ranjit, Swaminathan Chellappa, Augusto Rivas Costante, Chandan Manjunath, Laura Onasch-Vera, Hailey Winetrobe Nadel, Eric Rice, Swabha Swayamdipta*
+
+
 
 ### Best Paper 2025
 
@@ -1120,11 +1389,37 @@ Alexander Spangher, Xiang Ren, Jonathan May, Nanyun Peng
   [[Paper](https://arxiv.org/abs/2512.08924)]<br>
   *Authors: Chuhan Zhang, Guillaume Le Moing, Skanda Koppula, Ignacio Rocco, Liliane Momeni, Junyu Xie, Shuyang Sun, Rahul Sukthankar, Joëlle K. Barral, Raia Hadsell, Zoubin Ghahramani, Andrew Zisserman, Junlin Zhang, Mehdi S. M. Sajjadi*
 
+#### Best Paper Honorable Mention:
+
+* NitroGen: An Open Foundation Model for Generalist Gaming Agents (CVPR 2026) 
+  [[Paper](https://arxiv.org/abs/2601.02427)]<br>
+  *Authors: Loïc Magne, Anas Awadalla, Guanzhi Wang, Yinzhen Xu, Joshua Belofsky, Fengyuan Hu, Joohwan Kim, Ludwig Schmidt, Georgia Gkioxari, Jan Kautz, Yisong Yue, Yejin Choi, Yuke Zhu, Linxi Fan*
+
+* SAM 3D: 3Dfy Anything in Images (CVPR 2026) 
+  [[Paper](https://arxiv.org/abs/2511.16624)]<br>
+  *Authors: SAM 3D Team, Xingyu Chen, Fu-Jen Chu, Pierre Gleize, Kevin J Liang, Alexander Sax, Hao Tang, Weiyao Wang, Michelle Guo, Thibaut Hardin, Xiang Li, Aohan Lin, Jiawei Liu, Ziqi Ma, Anushka Sagar, Bowen Song, Xiaodong Wang, Jianing Yang, Bowen Zhang, Piotr Dollár, Georgia Gkioxari, Matt Feiszli, Jitendra Malik*
+
 #### Best Student Paper Award:
 
 * Native and Compact Structured Latents for 3D Generation (CVPR 2026) 
   [[Paper](https://arxiv.org/abs/2512.14692)]<br>
   *Authors: Jianfeng Xiang, Xiaoxue Chen, Sicheng Xu, Ruicheng Wang, Zelong Lv, Yu Deng, Hongyuan Zhu, Yue Dong, Hao Zhao, Nicholas Jing Yuan, Jiaolong Yang*
+
+#### Best Student Paper Honorable Mention:
+
+* ChordEdit: One-Step Low-Energy Transport for Image Editing (CVPR 2026) 
+  [[Paper](https://arxiv.org/abs/2602.19083)]<br>
+  *Authors: Liangsi Lu, Xuhang Chen, Minzhe Guo, Shichu Li, Jingchao Wang, Yang Shi*
+
+#### Longuet-Higgins Prize (Test of Time):
+
+* Deep Residual Learning for Image Recognition (CVPR 2016) 
+  [[Paper](https://arxiv.org/abs/1512.03385)]<br>
+  *Authors: Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun*
+
+* You Only Look Once: Unified, Real-Time Object Detection (CVPR 2016) 
+  [[Paper](https://arxiv.org/abs/1506.02640)]<br>
+  *Authors: Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi*
 
 ### Best Papers 2025
 
@@ -1335,6 +1630,39 @@ Alexander Spangher, Xiang Ren, Jonathan May, Nanyun Peng
 
 
 ## ECCV
+
+### Best Papers 2026
+
+#### Best Paper Award:
+
+* Heat Kernel Textures: the Geodesic Gaussians That Do Not Splat (ECCV 2026) 
+  [[Paper](https://arxiv.org/abs/2609.07557)]<br>
+  *Authors: Simone Foti, Caner Korkmaz, Stefanos Zafeiriou, Tolga Birdal*
+
+#### Best Paper Honorable Mention:
+
+* LSRM: High-Fidelity Object-Centric Reconstruction via Scaled Context Windows (ECCV 2026) 
+  [[Paper](https://arxiv.org/abs/2604.05182)]<br>
+  *Authors: Zhengqin Li, Cheng Zhang, Jakob Engel, Zhao Dong*
+
+* Poppy: Polarization-Based Plug-and-Play Guidance for Enhancing Surface Normal Estimation (ECCV 2026) 
+  [[Paper](https://arxiv.org/abs/2603.27891)]<br>
+  *Authors: Irene Kim, Sai Tanmay Reddy Chakkera, Alexandros Graikos, Dimitris Samaras, Akshat Dave*
+
+#### Koenderink Prize (Test of Time):
+
+* Perceptual Losses for Real-Time Style Transfer and Super-Resolution (ECCV 2016) 
+  [[Paper](https://arxiv.org/abs/1603.08155)]<br>
+  *Authors: Justin Johnson, Alexandre Alahi, Li Fei-Fei*
+
+* SSD: Single Shot MultiBox Detector (ECCV 2016) 
+  [[Paper](https://arxiv.org/abs/1512.02325)]<br>
+  *Authors: Wei Liu, Dragomir Anguelov, Dumitru Erhan, Christian Szegedy, Scott Reed, Cheng-Yang Fu, Alexander C. Berg*
+
+* Learning without Forgetting (ECCV 2016) 
+  [[Paper](https://arxiv.org/abs/1606.09282)]<br>
+  *Authors: Zhizhong Li, Derek Hoiem*
+
 
 ### Best Papers 2024
 
@@ -1746,6 +2074,14 @@ Benyamin Tabarsi; Aditya Basarkar; Xukun Liu; Dongkuan (DK) Xu; Tiffany Barnes
 
 ### ICLR
 
+* Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks (ICLR 2016) 
+  [[Paper](https://arxiv.org/abs/1511.06434)]<br>
+  *Authors: Alec Radford, Luke Metz, Soumith Chintala*
+
+* Continuous control with deep reinforcement learning (ICLR 2016) 
+  [[Paper](https://arxiv.org/abs/1509.02971)]<br>
+  *Authors: Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, Tom Erez, Yuval Tassa, David Silver, Daan Wierstra*
+
 * Adam: A Method for Stochastic Optimization (ICLR 2015) 
   [[Paper](https://arxiv.org/abs/1412.6980)]<br>
   *Authors: Diederik P. Kingma, Jimmy Ba*
@@ -1806,6 +2142,10 @@ Benyamin Tabarsi; Aditya Basarkar; Xukun Liu; Dongkuan (DK) Xu; Tiffany Barnes
 
 ### ICML
 
+* Asynchronous Methods for Deep Reinforcement Learning (ICML 2016) 
+  [[Paper](https://arxiv.org/abs/1602.01783)]<br>
+  *Authors: Volodymyr Mnih, Adrià Puigdomènech Badia, Mehdi Mirza, Alex Graves, Timothy P. Lillicrap, Tim Harley, David Silver, Koray Kavukcuoglu*
+
 * Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift (ICML 2015) 
   [[Paper](https://arxiv.org/abs/1502.03167)]<br>
   *Authors: Sergey Ioffe · Christian Szegedy*
@@ -1839,6 +2179,14 @@ Benyamin Tabarsi; Aditya Basarkar; Xukun Liu; Dongkuan (DK) Xu; Tiffany Barnes
   *Authors: Bernhard Schölkopf, Dominik Janzing, Jonas Peters, Eleni Sgouritsa, Kun Zhang, Joris Mooij*
 
 ### CVPR
+
+* Deep Residual Learning for Image Recognition (CVPR 2016) 
+  [[Paper](https://arxiv.org/abs/1512.03385)]<br>
+  *Authors: Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun*
+
+* You Only Look Once: Unified, Real-Time Object Detection (CVPR 2016) 
+  [[Paper](https://arxiv.org/abs/1506.02640)]<br>
+  *Authors: Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi*
 
 * Going Deeper with Convolutions (CVPR 2015) 
   [[Paper](https://arxiv.org/abs/1409.4842)]<br>
@@ -1984,6 +2332,18 @@ Benyamin Tabarsi; Aditya Basarkar; Xukun Liu; Dongkuan (DK) Xu; Tiffany Barnes
 
 
 ### ECCV
+
+* Perceptual Losses for Real-Time Style Transfer and Super-Resolution (ECCV 2016) 
+  [[Paper](https://arxiv.org/abs/1603.08155)]<br>
+  *Authors: Justin Johnson, Alexandre Alahi, Li Fei-Fei*
+
+* SSD: Single Shot MultiBox Detector (ECCV 2016) 
+  [[Paper](https://arxiv.org/abs/1512.02325)]<br>
+  *Authors: Wei Liu, Dragomir Anguelov, Dumitru Erhan, Christian Szegedy, Scott Reed, Cheng-Yang Fu, Alexander C. Berg*
+
+* Learning without Forgetting (ECCV 2016) 
+  [[Paper](https://arxiv.org/abs/1606.09282)]<br>
+  *Authors: Zhizhong Li, Derek Hoiem*
 
 * Microsoft COCO: Common Objects in Context (ECCV 2014) 
   [[Paper](https://arxiv.org/abs/1405.0312)]<br>
